@@ -1,0 +1,13 @@
+Enter N (number of cities): 4
+Enter cost matrix (use -1 for no direct path). 
+0 10 15 20
+10 0 35 25
+20 25 30 0
+5 35 0 30
+
+Enter start city index (0-based, default 0): 0
+Optimal cost: 75
+Path: 0 -> 2 -> 3 -> 1 -> 0
+
+
+=== Code Execution Successful ===
