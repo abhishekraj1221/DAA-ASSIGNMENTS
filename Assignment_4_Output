@@ -1,0 +1,19 @@
+Enter number of intersections (nodes) and roads (edges): 6 8
+Enter edges (u v weight):
+0 1 7
+0 2 9
+0 5 14
+1 2 10
+1 3 15
+2 3 11
+2 5 2
+3 4 6
+Enter ambulance starting location (source node): 0
+Enter number of hospitals: 2
+Enter hospital node indices:
+3 4
+
+Nearest hospital: Node 3
+Shortest travel time: 20 minutes
+Path: 0 2 3 
+
