@@ -1,0 +1,16 @@
+--- Relief Truck Logistics Optimizer ---
+Enter the number of different item types: 4
+Enter the truck's maximum capacity (kg): 10
+
+Enter the weight and utility value for each item:
+Item 1 - Weight (kg): 2 40
+Item 1 - Utility Value: Item 2 - Weight (kg): 3 50
+Item 2 - Utility Value: Item 3 - Weight (kg): 5 100
+Item 3 - Utility Value: Item 4 - Weight (kg): 4 60
+Item 4 - Utility Value: 
+Items to include in the truck:
+Item IDs: 1, 2, 3
+
+----------------------------------------
+Maximum total utility value that can be carried: 190
+----------------------------------------
