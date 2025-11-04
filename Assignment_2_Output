@@ -1,0 +1,15 @@
+Sort movies by (rating/year/popularity): rating
+
+Top 10 movies by rating:
+Movie 69544 | Rating: 9.9 | Year: 2009 | Popularity: 913447
+Movie 67912 | Rating: 9.9 | Year: 1989 | Popularity: 835690
+Movie 54161 | Rating: 9.9 | Year: 2000 | Popularity: 313196
+Movie 88128 | Rating: 9.9 | Year: 2005 | Popularity: 475938
+Movie 69738 | Rating: 9.9 | Year: 2020 | Popularity: 802040
+Movie 52546 | Rating: 9.9 | Year: 1996 | Popularity: 715676
+Movie 82818 | Rating: 9.9 | Year: 1994 | Popularity: 102384
+Movie 24647 | Rating: 9.9 | Year: 2000 | Popularity: 512395
+Movie 84150 | Rating: 9.9 | Year: 2014 | Popularity: 587330
+Movie 38097 | Rating: 9.9 | Year: 2011 | Popularity: 793364
+
+Sorted 100000 movies in 0.268645 seconds.
